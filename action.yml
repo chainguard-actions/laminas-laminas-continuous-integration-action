@@ -9,6 +9,6 @@ inputs:
     required: true
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/laminas/laminas-continuous-integration:1@sha256:0e10b98519eff57185315b132441fe5964a8064983611d95577593da3b4b1166'
+  image: 'docker://ghcr.io/laminas/laminas-continuous-integration:1@sha256:96c36edb2cc8a4a9069017e63418ca444351c2d83065ba0054dcafe2cd7592fa'
   args:
     - ${{ inputs.job }}
